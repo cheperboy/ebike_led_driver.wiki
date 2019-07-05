@@ -36,12 +36,12 @@ Below the design of PCB including two drivers (front and rear lights).
 ![fritzing design](https://github.com/cheperboy/ebike_led_driver/blob/master/hardware/fritzing_img.png)
 
 ## PCB soldered
-![PCB soldered](https://github.com/cheperboy/ebike_led_driver/blob/master/hardware/pcb_box.jpg)
+![PCB soldered](https://github.com/cheperboy/ebike_led_driver/blob/master/pictures/pcb_box.jpg)
 
 # Led Housing
 led pcb has 20mm diameter, 3/4" copper pipe has exactly enough room to hold it.
 led pcb is glued inside the tube.
 
-![led_housing_before](https://github.com/cheperboy/ebike_led_driver/blob/master/hardware/led_housing_before.jpg)
-![led_housing_after](https://github.com/cheperboy/ebike_led_driver/blob/master/hardware/led_housing_after.jpg)
+![led_housing_before](https://github.com/cheperboy/ebike_led_driver/blob/master/pictures/led_housing_before.jpg)
+![led_housing_after](https://github.com/cheperboy/ebike_led_driver/blob/master/pictures/led_housing_after.jpg)
 
