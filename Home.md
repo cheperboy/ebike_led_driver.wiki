@@ -1,4 +1,4 @@
-![](https://github.com/cheperboy/ebike_led_driver/blob/master/pictures/top.jpg)
+![](https://github.com/cheperboy/ebike_led_driver/blob/master/pictures/rear_light.jpg)
 
 # Motivation
 Find it so weird to recharge almost every day a dedicated battery for the rear light of my cargo e-bike while a there is a huge battery onboard available on this bike to power the motor!
