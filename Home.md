@@ -17,7 +17,10 @@ The goal of this project is to realize a e-bike front/rear led lamp with followi
 * Led housing made of 3/4" copper pipe (fits perfectly for XP-E2 leds)
  
 # Circuit design
-See [constant current instructable](https://www.instructables.com/id/Power-LED-s---simplest-light-with-constant-current/)
-![](https://github.com/cheperboy/ebike_led_driver/blob/master/hardware/led-driver-design.png)
-Versatile : could work with input voltage up to 60v. Low drop out voltage between input and output: can drive two led in series from 6 volt input.
-[![CircuitLab Schematic 5kv7tv7hzxj4](https://www.circuitlab.com/circuit/5kv7tv7hzxj4/screenshot/540x405/)](https://www.circuitlab.com/circuit/5kv7tv7hzxj4/led-driver-design/)
+See [constant current instructable led driver circuit](https://www.instructables.com/id/Power-LED-s---simplest-light-with-constant-current/) : Cheap and efficient, could work with input voltage up to 60 V. Low drop out voltage between input and output so it can drive two led in series from 6 volt input.
+
+Dimming the led is achieved with pwm from Attiny85. The rear light has two mode
+1. Constant low power
+2. Blink: alternate low power / high power light (best approach for visibility purpose)
+
+![CircuitLab](https://github.com/cheperboy/ebike_led_driver/blob/master/hardware/led-driver-design.png)
