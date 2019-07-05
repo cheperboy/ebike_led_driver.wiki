@@ -1,9 +1,7 @@
-| A  | B  |
+| ![led_housing_before](https://github.com/cheperboy/ebike_led_driver/blob/master/pictures/led_housing_before.jpg) | ![led_housing_after](https://github.com/cheperboy/ebike_led_driver/blob/master/pictures/led_housing_after.jpg)  |
 |---|---|
 
 
-|   |   |
-|A|B|
 
 ![](https://github.com/cheperboy/ebike_led_driver/blob/master/pictures/rear_light.jpg)
 
