@@ -17,6 +17,7 @@ The goal of this project is to realize a e-bike front/rear led lamp with followi
 * Led housing made of 3/4" copper pipe (fits perfectly for XP-E2 leds)
  
 # Circuit design
+## Schematic
 See [constant current instructable led driver circuit](https://www.instructables.com/id/Power-LED-s---simplest-light-with-constant-current/) : Cheap and efficient, could work with input voltage up to 60 V. Low drop out voltage between input and output so it can drive two led in series from 6 volt input.
 
 Dimming the led is achieved with pwm from Attiny85. 
@@ -30,5 +31,17 @@ The front light has two modes: OFF / ON (pwm dimmed to every available amps)
 Below the general principle of the schematic.
 ![CircuitLab](https://github.com/cheperboy/ebike_led_driver/blob/master/hardware/led-driver-design.png)
 
+## PCB design
 Below the design of PCB including two drivers (front and rear lights).
-![fritzing design](https://github.com/cheperboy/ebike_led_driver/blob/master/hardware/fritzing_img.png?raw=true)
+![fritzing design](https://github.com/cheperboy/ebike_led_driver/blob/master/hardware/fritzing_img.png)
+
+## PCB soldered
+![PCB soldered](https://github.com/cheperboy/ebike_led_driver/blob/master/hardware/pcb_box.jpg)
+
+# Led Housing
+led pcb has 20mm diameter, 3/4" copper pipe has exactly enough room to hold it.
+led pcb is glued inside the tube.
+
+![led_housing_before](https://github.com/cheperboy/ebike_led_driver/blob/master/hardware/led_housing_before.jpg)
+![led_housing_after](https://github.com/cheperboy/ebike_led_driver/blob/master/hardware/led_housing_after.jpg)
+
