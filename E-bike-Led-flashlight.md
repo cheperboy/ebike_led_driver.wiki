@@ -17,6 +17,8 @@ The goal of this project is to realize a e-bike front/rear led lamp with followi
 * Led housing made of 3/4" copper pipe (fits perfectly for XP-E2 leds)
  
 # Circuit design
+The available power from Brose motor is 14.6 W whose 3.6 W already used by a manufactured front lamp installed on the bike -> 11 W available for this project
+
 ## Schematic
 See [constant current instructable led driver circuit](https://www.instructables.com/id/Power-LED-s---simplest-light-with-constant-current/) : Cheap and efficient, could work with input voltage up to 60 V. Low drop out voltage between input and output so it can drive two led in series from 6 volt input.
 
