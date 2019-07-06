@@ -20,18 +20,29 @@ The goal of this project is to realize a e-bike front/rear led lamp with followi
 ## Schematic
 See [constant current instructable led driver circuit](https://www.instructables.com/id/Power-LED-s---simplest-light-with-constant-current/) : Cheap and efficient, could work with input voltage up to 60 V. Low drop out voltage between input and output so it can drive two led in series from 6 volt input.
 
-Dimming the led is achieved with pwm from Attiny85. 
+The value of R_sense limit the current through the led to 1A.
 
+Dimming the led is achieved with pwm from Attiny85.
+
+Rear light
 The rear light has two modes:
-1. Constant low power
-2. Blink: alternate low power / high power light (best approach for visibility purpose)
 
+Constant low power
+Blink: alternate low power / high power light (best approach for visibility purpose)
+Constant low power: pwm ratio is 10/255 -> about 0,25W
+
+Blink: ​pwm ratio is 10/255 during 500 ms and 60/255 during 50 ms. -> about 0,35 W​ ​
+
+Then about 10W still available for the front light (more than enough!)
+
+Front light
 The front light has two modes: OFF / ON (pwm dimmed to every available amps)
 
 Below the general principle of the schematic.
 ![CircuitLab](https://github.com/cheperboy/ebike_led_driver/blob/master/hardware/led-driver-design.png)
 
-## PCB design
+## PCB / stripboard design
+Components are soldered on a stripboard. it was intended to be a prototype but became the final circuit because works well and perfectly fits in the box.
 Below the design of PCB including two drivers (front and rear lights).
 ![fritzing design](https://github.com/cheperboy/ebike_led_driver/blob/master/hardware/fritzing_img.png)
 
