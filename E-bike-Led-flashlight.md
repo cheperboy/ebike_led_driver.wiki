@@ -3,7 +3,7 @@
 # Motivation
 Find it so weird to recharge almost every day a dedicated battery for the rear light of my cargo e-bike while a there is a huge battery onboard available on this bike to power the motor!
 
-Power leds (1W) became so cheap and come with optics, it is perfect for any project needing efficient light system.
+Power leds (3W) became so cheap and come with optics, it is perfect for any project needing efficient light system.
  
 # Objective
 The goal of this project is to realize a e-bike front/rear led lamp with following constraints:
